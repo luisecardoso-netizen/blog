@@ -1,0 +1,199 @@
+/* INICIO DE TODOS */
+body{
+    background-color: #7D1102;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0px;
+}
+
+header{
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: black;
+}
+
+nav{
+    text-align: right;
+    margin-bottom: -50px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+.introducao{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.logo{
+    transition: 1s;
+}
+.logo:hover{
+    transform: translate(30px, 10px);
+}
+.comidas{
+    transition: 1s;
+}
+.comidas:hover{
+    transform: scale(1.1);
+}
+
+.topo{
+    width: 100px;
+    padding: 10px;
+    background: #7D1102;
+    margin: 20px;
+    border: 4px solid black;
+    border-radius: 20px;
+    text-align: center;
+    transition: 1s;
+}
+.topo:hover{
+    width: 100px;
+    padding: 10px;
+    background: #cf4a39;
+    margin: 20px;
+    border: 4px solid black;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.rodape{
+    position: sticky;
+    bottom: 0px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    opacity: 1;
+    transition: 1s;
+}
+.rodape:hover{
+    opacity: 0.3;
+}
+.deslocar{
+    animation: mover 3s infinite;
+}
+@keyframes mover{
+    0%{transform: translatex(-50px);}
+    50%{transform: translatex(50px);}
+    100%{transform: translatex(-50px);}
+}
+
+/* MEUS PLANOS */
+
+h2{
+    text-align: center;
+    font-size: 50px; 
+    color: rgba(255, 255, 255, 0.685);
+    animation: aumentar 2s;
+}
+@keyframes aumentar{
+    0%{transform: scale(1);}
+    50%{transform: scale(1.2);}
+    100%{transform: scale(1);}
+}
+
+.caixa{
+    padding: 25px;
+    margin-left: 300px;
+    margin-right: 300px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.685);
+    border: 5px solid rgba(0, 0, 0, 0.671);
+    transition: 1s;
+    box-shadow: 0 3px 10px black;
+}
+
+.caixa-2{
+    width: 500px;
+    height: 300px;
+    padding: 25px;
+    margin-left: 650px;
+    margin-right: 300px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.685);
+    border: 5px solid rgba(0, 0, 0, 0.671);
+    overflow: auto;
+    box-shadow: 0 3px 10px black;
+}
+
+.caixa-3{
+    width: 700px;
+    height: 300px;
+    padding: 25px;
+    margin-left: 570px;
+    margin-right: 300px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.685);
+    border: 5px solid rgba(0, 0, 0, 0.671);
+    overflow: scroll;
+    box-shadow: 0 3px 10px black;
+}
+
+h3{
+    color: rgba(0, 0, 0, 0.671);
+    font-size: 30px;
+}
+
+/* CURRICULO */
+
+table{
+    text-align: center;
+    margin-left: 390px;
+}
+td{
+    border: 1px solid black;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.514);
+    color: white;
+}
+th{
+    border: 1px solid black;
+    background: rgba(172, 41, 41, 0.521);
+    color: black;
+    padding: 12px;
+}
+
+ul{
+    list-style-position: inside;
+    padding-right: 55px;
+}
+
+/* PLANOS */
+
+button{
+    background: #7D1102;
+    color: white;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 0;
+    transition: 1s;
+}
+button:active{
+    background: #7D1102;
+    color: white;
+    border: 1px solid black;
+    padding: 10px;
+}
+button:hover{
+    background: #7d100288;
+    color: white;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 20px
+}
+
+/* hooby */
+
+.tamanho{
+    width: 450px;
+    height: 300px;
+    transition: 0.5s;
+}
+.tamanho:hover{
+    width: 350px;
+    height: 300px;
+}
